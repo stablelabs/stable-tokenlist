@@ -9,7 +9,7 @@
       "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
       "name": "Tether USD",
       "symbol": "USDT0",
-      "decimals": 18,
+      "decimals": 6,
       "logoURI": "https://s2.coinmarketcap.com/static/img/coins/200x200/38517.png"
     },
     {
